@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Cross Piste Niederbipp: Motocross-Training in der Region Oberaargau mit Pistenstatus, Trainingszeiten, Webcam, Anfahrt und Kontakt."
+    />
+    <meta name="theme-color" content="#111513" />
+    <title>Cross Piste Niederbipp | Moto-Cross Training im Oberaargau</title>
+    <link rel="preload" href="assets/webcam-track.jpg" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Cross Piste Niederbipp Startseite">
+        <span class="brand-mark">CP</span>
+        <span>
+          <strong>Cross Piste</strong>
+          <small>Niederbipp</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Hauptnavigation" data-nav>
+        <a href="#status">Status</a>
+        <a href="#zeiten">Trainingszeiten</a>
+        <a href="#webcam">Webcam</a>
+        <a href="#wetter">Wetter</a>
+        <a href="#bilder">Bilder</a>
+        <a href="#anfahrt">Anfahrt</a>
+        <a href="#links">Links</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="icon-button" href="tel:+41326332050" aria-label="Info-Band anrufen">
+          <i data-lucide="phone"></i>
+        </a>
+        <button class="menu-button" type="button" aria-label="Menü öffnen" aria-expanded="false" data-menu-toggle>
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Cross Piste Niederbipp">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Moto-Cross Training seit 1979</p>
+          <h1>Cross Piste Niederbipp</h1>
+          <p class="hero-copy">
+            Die regionale Trainingspiste für Fahrerinnen und Fahrer, die nach Feierabend oder am Samstag Staub,
+            Kurven und Sprünge suchen.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="tel:+41326332050">
+              <i data-lucide="phone"></i>
+              Info-Band anrufen
+            </a>
+            <a class="button secondary" href="#kontakt">
+              <i data-lucide="send"></i>
+              Trainingsanfrage
+            </a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Kurzinfos">
+          <div>
+            <span>Heute wichtig</span>
+            <strong>Vor der Abfahrt Status prüfen</strong>
+          </div>
+          <div>
+            <span>Telefon</span>
+            <strong>+41 32 633 20 50</strong>
+          </div>
+          <div>
+            <span>Standort</span>
+            <strong>Moosmattweg, Niederbipp</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section class="status-band" id="status" aria-label="Pistenstatus">
+        <div class="section-inner status-grid">
+          <div>
+            <p class="eyebrow dark">Pistenstatus</p>
+            <h2>Erst anrufen, dann losfahren.</h2>
+          </div>
+          <p>
+            Wetter, Unterhalt und Streckenzustand können kurzfristig ändern. Das Info-Band gibt vor der Anfahrt den
+            aktuellen Stand durch.
+          </p>
+          <p class="status-message">
+            Aktuelle Meldung der bestehenden Seite: Piste ist offen. Immer vor der Abfahrt prüfen.
+          </p>
+          <a class="button dark" href="tel:+41326332050">
+            <i data-lucide="phone-call"></i>
+            +41 32 633 20 50
+          </a>
+        </div>
+      </section>
+
+      <section class="section" id="zeiten">
+        <div class="section-inner split">
+          <div class="section-heading">
+            <p class="eyebrow">Training</p>
+            <h2>Trainingszeiten</h2>
+            <p>
+              Klare Zeiten, kurze Wege, echter Pistenbetrieb. Für April und August gilt am Samstag ein angepasstes
+              Zeitfenster.
+            </p>
+          </div>
+
+          <div class="schedule">
+            <article>
+              <span>Dienstag</span>
+              <strong>17:00 - 20:00</strong>
+            </article>
+            <article>
+              <span>Mittwoch</span>
+              <strong>17:00 - 20:00</strong>
+            </article>
+            <article>
+              <span>Donnerstag</span>
+              <strong>17:00 - 20:00</strong>
+            </article>
+            <article class="accent">
+              <span>Samstag</span>
+              <strong>13:00 - 18:00</strong>
+              <small>April und August: 16:00 - 19:00</small>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted" id="piste">
+        <div class="section-inner">
+          <div class="section-heading narrow">
+            <p class="eyebrow">Piste</p>
+            <h2>Gebaut für Training, Rhythmus und Linie.</h2>
+          </div>
+          <div class="feature-grid">
+            <article>
+              <i data-lucide="bike"></i>
+              <h3>Moto-Cross Fokus</h3>
+              <p>Trainingspiste für MX-Fahrerinnen und MX-Fahrer mit direktem, unkompliziertem Zugang.</p>
+            </article>
+            <article>
+              <i data-lucide="mountain"></i>
+              <h3>Natürliche Topografie</h3>
+              <p>Die ehemalige Grube bietet Höhenwechsel, Bodenstruktur und Kurven, die echtes Training fordern.</p>
+            </article>
+            <article>
+              <i data-lucide="wrench"></i>
+              <h3>Unterhalt vor Betrieb</h3>
+              <p>Streckenzustand und Wetter entscheiden. Deshalb bleibt das Info-Band der schnellste Check.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="webcam">
+        <div class="section-inner">
+          <div class="section-heading inline">
+            <div>
+              <p class="eyebrow">Webcam</p>
+              <h2>Ein Blick auf die Piste</h2>
+            </div>
+            <a class="button outline" href="http://webcam.crosspiste.ch/webcam/live02.jpg" target="_blank" rel="noreferrer">
+              <i data-lucide="external-link"></i>
+              Livebild öffnen
+            </a>
+          </div>
+
+          <div class="gallery">
+            <figure>
+              <img src="assets/webcam-track.jpg" alt="Webcam-Ansicht der Motocross-Piste in Niederbipp" />
+              <figcaption>Streckenbereich</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/webcam-start.jpg" alt="Webcam-Ansicht mit Start- und Fahrbereich" />
+              <figcaption>Startbereich</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/webcam-paddock.jpg" alt="Webcam-Ansicht von Zufahrt und Pistenumfeld" />
+              <figcaption>Umfeld</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted weather-section" id="wetter">
+        <div class="section-inner weather-layout">
+          <div class="weather-card">
+            <iframe
+              class="weather-frame"
+              title="Aktuelles Wetter Niederbipp"
+              src="https://www.meteoblue.com/en/weather/widget/three/niederbipp_switzerland_2659476?geoloc=fixed&nocurrent=0&noforecast=0&days=3&tempunit=CELSIUS&windunit=KILOMETER_PER_HOUR&layout=image"
+              loading="lazy"
+            ></iframe>
+            <span><i data-lucide="cloud-sun"></i> Wetter Niederbipp</span>
+          </div>
+          <div class="section-heading">
+            <p class="eyebrow">Wetter</p>
+            <h2>Wetter und Pistenstatus zusammen prüfen.</h2>
+            <p>
+              Live-Wetter für Niederbipp plus Pistenstatus: Fürs Training zählt immer die Kombination aus Wetter,
+              Unterhalt und Info-Band.
+            </p>
+            <div class="button-row">
+              <a class="button primary" href="https://www.meteoblue.com/en/weather/week/niederbipp_switzerland_2659476" target="_blank" rel="noreferrer">
+                <i data-lucide="cloud-sun"></i>
+                Wetter öffnen
+              </a>
+              <a class="button secondary light" href="tel:+41326332050">
+                <i data-lucide="phone-call"></i>
+                Status anrufen
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="bilder">
+        <div class="section-inner">
+          <div class="section-heading inline">
+            <div>
+              <p class="eyebrow">Bilder</p>
+              <h2>Training, Strecke und Vereinsarbeit</h2>
+              <p>Die Galerie enthält 94 Bilder. Hier ist ein kompakter Auszug aus Training, Strecke und Vereinsarbeit.</p>
+            </div>
+            <a class="button outline" href="https://www.crosspiste.ch/index.php/bilder" target="_blank" rel="noreferrer">
+              <i data-lucide="images"></i>
+              Galerie öffnen
+            </a>
+          </div>
+
+          <div class="photo-wall">
+            <figure class="wide">
+              <img src="assets/original/gallery-pistenansicht-motocross-1.jpg" alt="Pistenansicht Motocross Niederbipp" />
+            </figure>
+            <figure>
+              <img src="assets/original/gallery-training-1.jpg" alt="Motocross Training Niederbipp" />
+            </figure>
+            <figure>
+              <img src="assets/original/gallery-training-2.jpg" alt="Training auf der Cross Piste" />
+            </figure>
+            <figure>
+              <img src="assets/original/gallery-pistenansicht-motocross-4.jpg" alt="Pistenbereich und Kurven" />
+            </figure>
+            <figure>
+              <img src="assets/original/gallery-training-5.jpg" alt="Fahrer auf der Motocross-Piste" />
+            </figure>
+            <figure class="wide">
+              <img src="assets/original/seitenwagen.jpg" alt="Historisches Motocross-Bild mit Seitenwagen" />
+            </figure>
+            <figure>
+              <img src="assets/original/luftbild.jpg" alt="Luftbild der Cross Piste" />
+            </figure>
+            <figure>
+              <img src="assets/original/helfer.jpg" alt="Helfer bei der Cross Piste" />
+            </figure>
+            <figure>
+              <img src="assets/original/gallery-training-6.jpg" alt="Motocross Training auf der Cross Piste" />
+            </figure>
+            <figure>
+              <img src="assets/original/gallery-pistenansicht-motocross-6.jpg" alt="Pistenansicht der Cross Piste Niederbipp" />
+            </figure>
+            <figure>
+              <img src="assets/original/gallery-training-7.jpg" alt="Fahrer beim Training" />
+            </figure>
+            <figure>
+              <img src="assets/original/gallery-pistenansicht-motocross-8.jpg" alt="Motocross-Piste Niederbipp" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="anfahrt">
+        <div class="section-inner location-layout">
+          <div class="section-heading">
+            <p class="eyebrow">Anfahrt</p>
+            <h2>Direkt bei Niederbipp, schnell ab Oensingen.</h2>
+            <p>
+              Autobahnausfahrt Oensingen, Richtung Industrie Süd, Tela / Moosmattweg. Die Karte führt direkt zum
+              Pistenbereich.
+            </p>
+            <div class="button-row">
+              <a
+                class="button primary"
+                href="https://www.google.com/maps/search/?api=1&query=Crosspiste%20Niederbipp%2C%204704%20Niederbipp%2C%20Switzerland"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <i data-lucide="map-pin"></i>
+                Route öffnen
+              </a>
+              <a class="button secondary light" href="#kontakt">
+                <i data-lucide="message-square"></i>
+                Frage stellen
+              </a>
+            </div>
+          </div>
+          <div class="map-card">
+            <iframe
+              class="map-frame"
+              title="Google Maps Karte zur Cross Piste Niederbipp"
+              src="https://www.google.com/maps?q=Crosspiste%20Niederbipp%2C%204704%20Niederbipp%2C%20Switzerland&z=15&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Crosspiste%20Niederbipp%2C%204704%20Niederbipp%2C%20Switzerland"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Route zur Cross Piste Niederbipp auf Google Maps öffnen"
+            >
+              <i data-lucide="navigation"></i>
+              Route auf Google Maps öffnen
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted info-section">
+        <div class="section-inner">
+          <div class="section-heading narrow">
+            <p class="eyebrow">Info</p>
+            <h2>Die Inhalte der alten Info-Seite, neu sortiert.</h2>
+            <p>
+              Die Originalseite beschreibt die Entstehung aus dem Autobahnbau A1 und die Entwicklung durch viel
+              Fronarbeit. Hier sind die wichtigsten Themen übersichtlich zusammengefasst.
+            </p>
+          </div>
+          <div class="info-grid">
+            <article>
+              <img src="assets/original/infrastruktur-1.jpg" alt="Infrastruktur auf der Cross Piste" />
+              <h3>Infrastruktur</h3>
+              <p>Festinstallationen, Bewässerung und Maschinenpark gehören zur laufenden Pistenbereitstellung.</p>
+            </article>
+            <article>
+              <img src="assets/original/infrastruktur-2.jpg" alt="Maschinen und Infrastruktur der Piste" />
+              <h3>Pistenbereitstellung</h3>
+              <p>Unterhalt und Zustand entscheiden darüber, ob gefahren werden kann. Deshalb bleibt das Info-Band zentral.</p>
+            </article>
+            <article>
+              <img src="assets/original/helfer.jpg" alt="Helferinnen und Helfer der Cross Piste" />
+              <h3>Helfer</h3>
+              <p>Die Piste lebt vom Einsatz vieler Helferinnen und Helfer, die den Betrieb möglich machen.</p>
+            </article>
+          </div>
+          <div class="topic-strip" aria-label="Weitere Originalthemen">
+            <span>Die Colas-Grube</span>
+            <span>Pistenbereitstellung</span>
+            <span>Festinstallationen</span>
+            <span>Bewässerung</span>
+            <span>Maschinenpark</span>
+            <span>Helfer</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section story">
+        <div class="section-inner story-grid">
+          <div>
+            <p class="eyebrow">Seit 1979</p>
+            <h2>Aus der Colas-Grube zur regionalen Cross Piste.</h2>
+          </div>
+          <p>
+            Was als Trainingsmöglichkeit von engagierten Moto-Cross-Fahrern begann, wurde über Jahrzehnte mit viel
+            Fronarbeit und Investitionen weiterentwickelt. Heute ist die Cross Piste Niederbipp ein fester Ort für
+            Training, Gemeinschaft und Motorsport im Oberaargau.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="links">
+        <div class="section-inner">
+          <div class="section-heading inline">
+            <div>
+              <p class="eyebrow">Links</p>
+              <h2>Partner und nützliche Adressen</h2>
+            </div>
+            <a class="button outline" href="https://www.crosspiste.ch/index.php/links" target="_blank" rel="noreferrer">
+              <i data-lucide="external-link"></i>
+              Original-Links
+            </a>
+          </div>
+          <div class="link-grid">
+            <a href="http://www.mc-roggenburg.ch/" target="_blank" rel="noreferrer">Moto-Club Roggenburg</a>
+            <a href="http://www.offroad-training.ch" target="_blank" rel="noreferrer">Dany Wirz Offroad Training</a>
+            <a href="http://www.niederbipp.ch/de/" target="_blank" rel="noreferrer">Gemeinde Niederbipp</a>
+            <a href="http://www.kyb.ch" target="_blank" rel="noreferrer">KYB Schweiz</a>
+            <a href="http://www.mx.moor.biz" target="_blank" rel="noreferrer">mx.moor.biz</a>
+            <a href="http://www.garage-bachmann.ch" target="_blank" rel="noreferrer">Garage Bachmann</a>
+            <a href="http://www.ktm-shop.ch/" target="_blank" rel="noreferrer">Meister Motorcycle</a>
+            <a href="http://www.stefan-pluess.ch/" target="_blank" rel="noreferrer">Fahrschule Stefan Plüss</a>
+            <a href="http://www.swissoffroaders.ch" target="_blank" rel="noreferrer">Swissoffroaders</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="kontakt">
+        <div class="section-inner contact-layout">
+          <div class="contact-copy">
+            <p class="eyebrow">Kontakt</p>
+            <h2>Training planen oder kurz nachfragen.</h2>
+            <p>
+              Für den aktuellen Pistenstatus immer das Info-Band nutzen. Für allgemeine Fragen kann eine kurze Anfrage
+              per E-Mail gesendet werden.
+            </p>
+            <div class="contact-list">
+              <span>
+                <i data-lucide="user"></i>
+                Christian Müller
+              </span>
+              <a href="mailto:info@crosspiste.ch">
+                <i data-lucide="mail"></i>
+                info@crosspiste.ch
+              </a>
+              <a href="tel:+41326332050">
+                <i data-lucide="phone"></i>
+                +41 32 633 20 50
+              </a>
+              <span>
+                <i data-lucide="building-2"></i>
+                Crosspiste MRT Niederbipp GmbH, Güggelhof 1, 4704 Niederbipp
+              </span>
+              <a href="https://www.crosspiste.ch" target="_blank" rel="noreferrer">
+                <i data-lucide="globe"></i>
+                crosspiste.ch
+              </a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Crosspiste%20Niederbipp%2C%204704%20Niederbipp%2C%20Switzerland" target="_blank" rel="noreferrer">
+                <i data-lucide="map-pin"></i>
+                Niederbipp BE
+              </a>
+            </div>
+            <p class="contact-note">Hinweis der Originalseite: Keine Telefonanrufe. Das Telefon dient als Info-Band für den Pistenstatus.</p>
+          </div>
+
+          <form class="contact-form" data-contact-form>
+            <label>
+              Name
+              <input name="name" type="text" autocomplete="name" required />
+            </label>
+            <label>
+              Telefon oder E-Mail
+              <input name="contact" type="text" autocomplete="email" required />
+            </label>
+            <label>
+              Thema
+              <select name="topic">
+                <option>Training / Pistenstatus</option>
+                <option>Anfahrt</option>
+                <option>Allgemeine Frage</option>
+                <option>Verein / Geschichte</option>
+              </select>
+            </label>
+            <label>
+              Nachricht
+              <textarea name="message" rows="4" required>Guten Tag, ich habe eine Frage zur Cross Piste Niederbipp.</textarea>
+            </label>
+            <button class="button primary full" type="submit">
+              <i data-lucide="send"></i>
+              Anfrage per E-Mail senden
+            </button>
+            <p class="form-status" role="status" data-form-status></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="section-inner footer-inner">
+        <a class="brand footer-brand" href="#top">
+          <span class="brand-mark">CP</span>
+          <span>
+            <strong>Cross Piste</strong>
+            <small>Niederbipp</small>
+          </span>
+        </a>
+        <p>Moto-Cross Training im Oberaargau. Vor der Abfahrt immer den aktuellen Pistenstatus prüfen.</p>
+      </div>
+    </footer>
+  </body>
+</html>
